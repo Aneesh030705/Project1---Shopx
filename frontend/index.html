@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Shop — Modern Dark E‑Commerce</title>
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a href="#" class="logo">Shop<span class="logo-accent">X</span></a>
+				<nav class="main-nav" aria-label="Main navigation">
+					<ul class="nav-list">
+						<li><a href="#" class="nav-link active">Home</a></li>
+						<li><a href="products.html" class="nav-link">Products</a></li>
+						<li><a href="cart.html" class="nav-link">Cart</a></li>
+						<li><a href="login.html" class="nav-link">Login</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section class="hero" aria-labelledby="hero-heading">
+				<div class="container hero-inner">
+					<h1 id="hero-heading">Discover what you love. Buy what you need.</h1>
+					<p class="hero-sub">Curated essentials, top brands, and fast shipping — all in one place.</p>
+					<a href="products.html" class="btn btn-primary">Shop Now</a>
+				</div>
+			</section>
+
+			<section class="featured container" aria-labelledby="featured-heading">
+				<h2 id="featured-heading" class="section-title">Featured Products</h2>
+				<div id="product-grid" class="product-grid">
+					<!-- Products will be loaded here from localStorage by js/products.js -->
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<p>© 2026 ShopX. All rights reserved.</p>
+			</div>
+		</footer>
+		<script src="js/modal.js"></script>
+		<script src="js/auth.js"></script>
+		<script src="js/products.js"></script>
+	</body>
+</html>

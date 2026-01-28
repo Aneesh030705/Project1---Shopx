@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Your Cart — ShopX</title>
+		<link rel="stylesheet" href="css/style.css">
+	</head>
+	<body>
+		<header class="site-header">
+			<div class="container header-inner">
+				<a href="#" class="logo">Shop<span class="logo-accent">X</span></a>
+				<nav class="main-nav" aria-label="Main navigation">
+					<ul class="nav-list">
+						<li><a href="#" class="nav-link active">Home</a></li>
+						<li><a href="products.html" class="nav-link">Products</a></li>
+						<li><a href="cart.html" class="nav-link">Cart</a></li>
+						<li><a href="login.html" class="nav-link">Login</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main class="container" id="main">
+			<header class="page-header" style="padding:28px 0">
+				<h1 class="section-title" id="cart-heading">Your Cart</h1>
+			</header>
+
+			<section class="cart" aria-labelledby="cart-heading">
+				<div class="cart-grid" style="display:grid;grid-template-columns:1fr 320px;gap:24px">
+					<div class="cart-items">
+						<ul id="cart-list" class="cart-list" style="list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px">
+							<!-- Cart items rendered by js/cart.js -->
+						</ul>
+					</div>
+
+					<aside class="cart-summary product-card" aria-labelledby="summary-heading" style="height:max-content">
+						<h2 id="summary-heading" class="section-title">Summary</h2>
+						<dl style="display:flex;flex-direction:column;gap:8px;margin:0 0 18px">
+							<div style="display:flex;justify-content:space-between"><dt>Subtotal</dt><dd id="cart-subtotal" class="product-price">₹0</dd></div>
+							<div style="display:flex;justify-content:space-between;color:var(--muted)"><dt>Shipping</dt><dd>Calculated at checkout</dd></div>
+						</dl>
+						<a href="#" class="btn btn-primary" style="width:100%;text-align:center">Checkout</a>
+					</aside>
+				</div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+			<div class="container footer-inner">
+				<p>© 2026 ShopX. All rights reserved.</p>
+			</div>
+		</footer>
+		<script src="js/modal.js"></script>
+		<script src="js/auth.js"></script>
+		<script src="js/cart.js"></script>
+	</body>
+</html>

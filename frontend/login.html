@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Login — ShopX</title>
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#" class="logo">Shop<span class="logo-accent">X</span></a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <ul class="nav-list">
+            <li><a href="#" class="nav-link active">Home</a></li>
+            <li><a href="products.html" class="nav-link">Products</a></li>
+            <li><a href="cart.html" class="nav-link">Cart</a></li>
+            <li><a href="login.html" class="nav-link">Login</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="auth" aria-labelledby="login-heading" style="display:flex;align-items:center;justify-content:center;min-height:60vh;padding:40px 0">
+        <div class="product-card" style="max-width:420px;width:100%;padding:28px">
+          <h1 id="login-heading" style="margin:0 0 12px">Login</h1>
+          <p style="margin:0 0 18px;color:var(--muted)">Sign in to your account to access orders and faster checkout.</p>
+
+          <form action="#" method="post" novalidate>
+            <div style="display:flex;flex-direction:column;gap:10px">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required autocomplete="email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+
+              <label for="password">Password</label>
+              <input id="password" name="password" type="password" required autocomplete="current-password" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit">
+            </div>
+
+            <div style="margin-top:18px;display:flex;gap:12px;flex-direction:column">
+              <button type="submit" class="btn btn-primary">Login</button>
+              <p style="margin:0;text-align:center;color:var(--muted)">Don't have an account? <a href="signup.html" class="nav-link" style="color:var(--accent);padding:0">Sign up</a></p>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>© 2026 ShopX. All rights reserved.</p>
+      </div>
+    </footer>
+    <script src="js/modal.js"></script>
+    <script src="js/auth.js"></script>
+  </body>
+</html>
